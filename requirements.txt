@@ -1,0 +1,3 @@
+gtts
+Playsound==1.2.2
+Faker
